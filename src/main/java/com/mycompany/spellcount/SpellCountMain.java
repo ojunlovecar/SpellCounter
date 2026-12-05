@@ -13,8 +13,16 @@ import java.util.Map;
  */
 public class SpellCountMain {
     public static void main(String[] args) {
-        String text = readText(args);
-        Map<String, Map<Integer, Integer>> result = countByCategory(text);
-        printResult(result);
+        try
+        {
+            String text = readText(args);
+            Map<String, Map<Integer, Integer>> result = countByCategory(text);
+            printResult(result);
+        }
+        catch (Exception e)
+        {
+            e.printStackTrace();
+        }
+        
     }
 }
